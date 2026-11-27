@@ -1,0 +1,17 @@
+{
+    "name": "andres/ejercicio5poo-personaje-autoload",
+    "description": "ejercicio Personajes PSR-Autoload",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "cristian pinzon",
+            "email": "cristianpinzon0809@gmail.com"
+        }
+    ],
+    "require": {}
+}
